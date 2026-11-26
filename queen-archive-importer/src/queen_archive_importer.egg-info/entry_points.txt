@@ -1,0 +1,5 @@
+[console_scripts]
+queen-archive = queen_archive.cli:main
+
+[gui_scripts]
+queen-archive-gui = queen_archive.__main__:main

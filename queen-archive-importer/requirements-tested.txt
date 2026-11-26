@@ -1,0 +1,5 @@
+# Versions actually used for the delivered test run (Python 3.12.14 / Linux).
+# PySide6 pins its Qt component packages to matching versions automatically.
+PySide6==6.12.0
+mutagen==1.48.1
+pytest==9.1.1

@@ -1,0 +1,8 @@
+PySide6<7,>=6.8
+mutagen<2,>=1.47
+
+[build]
+pyinstaller<7,>=6
+
+[test]
+pytest<10,>=8

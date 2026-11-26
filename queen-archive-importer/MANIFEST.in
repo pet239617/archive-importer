@@ -1,0 +1,8 @@
+include README.md
+include requirements*.txt
+include *_windows.bat
+include desktop_entry.py
+recursive-include docs *.md *.xml *.txt
+recursive-include examples *.json *.csv
+recursive-include tests *.py
+recursive-include tools *.py

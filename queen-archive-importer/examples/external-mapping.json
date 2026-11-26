@@ -1,0 +1,10 @@
+{
+  "table": "files",
+  "key_column": "checksum",
+  "columns": {
+    "checksum": "sha256",
+    "path": "file_path",
+    "title": "title"
+  },
+  "constants": {}
+}

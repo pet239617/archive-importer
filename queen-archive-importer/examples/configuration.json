@@ -1,0 +1,19 @@
+{
+  "source": "D:\\QueenArchive\\IMPORT",
+  "destination": "D:\\QueenArchive\\ARCHIVE",
+  "recursive": true,
+  "mode": "copy",
+  "extensions": [],
+  "exclusions": ["*.part", "*.tmp", ".qai-*"],
+  "filename_template": "{track:02d} - {title}.{ext}",
+  "folder_template": "{artist}/[{year} - ]{album}/[Disc {disc:02d}]",
+  "generic_filename_template": "{stem}.{ext}",
+  "generic_folder_template": "Assets/{kind}",
+  "duplicate_policy": "review",
+  "collision_policy": "review",
+  "write_metadata": false,
+  "normalization": true,
+  "scan_archive": false,
+  "max_component": 180,
+  "max_path": 240
+}
